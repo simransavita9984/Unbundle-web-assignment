@@ -3,6 +3,9 @@
 
 Built with: HTML5, CSS3, Vanilla JavaScript 
 
+#Live Demo
+https://unbundle-web-assignment.vercel.app/
+
 ## 6 Sections Implemented (from Figma Design)
 1. **Navbar** — Sticky, scroll-aware, mobile hamburger, active link highlight
 2. **Hero** — Split layout: clinic visual + consultation booking form
