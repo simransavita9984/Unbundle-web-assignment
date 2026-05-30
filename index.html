@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clove Dental – Expert Dental Guidance in Delhi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Nunito+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-text">clove<span class="logo-smile">:)</span></span>
+        <span class="logo-sub">DENTAL</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#treatments">Treatments</a>
+        <a href="#why-clove">About</a>
+        <a href="#patients">Testimonials</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:9856589510" class="btn btn-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.02 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14z"/></svg>
+          985-6589-510
+        </a>
+        <a href="#book" class="btn btn-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Book Appointment
+        </a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+   
+      <div class="hero-left">
+        <div class="hero-img-wrap">
+          <div class="hero-img-placeholder">
+            <div class="hero-img-content">
+              <div class="hero-badge-overlay">
+                <div class="hero-tooth-icon">🦷</div>
+                <div>
+                  <strong>Painless Root Canal Treatment in Delhi</strong>
+                  <p>Expert RCT: Zero Pain. Right Here in Delhi.</p>
+                </div>
+              </div>
+              <div class="doctor-illustration">
+                <div class="doc-circle">
+                  <span>👨‍⚕️</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-stats-bar">
+            <div class="stat-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+              <span><strong>600+</strong> Clinics</span>
+            </div>
+            <div class="stat-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+              <span><strong>1300+</strong> Dentists</span>
+            </div>
+            <div class="stat-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span><strong>35K+</strong> Ortho Cases</span>
+            </div>
+            <div class="stat-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              <span><strong>30L+</strong> Implants Placed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="hero-form-wrap" id="book">
+        <h2>Get Expert Dental Guidance in Delhi</h2>
+        <p>Book your free consultation today and take the first step towards healthy, beautiful teeth.</p>
+        <form class="consult-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <input type="text" placeholder="Name" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="Mobile Number" required autocomplete="tel" />
+          </div>
+          <div class="form-group captcha-row">
+            <input type="text" placeholder="Captcha" required />
+            <div class="captcha-box">1514</div>
+          </div>
+          <p class="form-disclaimer">
+            I agree to CLOVE Dental's <a href="#">Terms</a> and <a href="#">Privacy Policy</a> and consent to contact via phone, email, or SMS.
+          </p>
+          <button type="submit" class="btn btn-primary btn-full">Book a Free Consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="treatments" id="treatments">
+    <div class="container">
+      <div class="section-header">
+        <h2>Types of Root Canal Treatments</h2>
+        <p>In a root canal, the dentist removes infected pulp, cleans the tooth, and fills it with special material.</p>
+      </div>
+      <div class="treatments-grid">
+
+        <div class="treatment-card">
+          <div class="treatment-img">
+            <div class="tooth-img tooth-img--rct">
+              <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="60" cy="35" rx="38" ry="30" fill="#FFF3EE" stroke="#FF6B35" stroke-width="2"/>
+                <path d="M30 55 Q25 90 20 120 Q25 125 30 120 Q35 90 40 70" fill="#FFF3EE" stroke="#FF6B35" stroke-width="1.5"/>
+                <path d="M90 55 Q95 90 100 120 Q95 125 90 120 Q85 90 80 70" fill="#FFF3EE" stroke="#FF6B35" stroke-width="1.5"/>
+                <path d="M45 60 Q50 100 48 130 Q53 133 58 130 Q56 100 60 60" fill="#FFF3EE" stroke="#FF6B35" stroke-width="1.5"/>
+                <path d="M75 60 Q70 100 72 130 Q67 133 62 130 Q64 100 60 60" fill="#FFF3EE" stroke="#FF6B35" stroke-width="1.5"/>
+                <ellipse cx="60" cy="35" rx="20" ry="15" fill="#FF6B35" opacity="0.15"/>
+                <line x1="60" y1="20" x2="60" y2="55" stroke="#FF6B35" stroke-width="2" stroke-dasharray="3,2"/>
+              </svg>
+            </div>
+          </div>
+          <div class="treatment-info">
+            <h3>Root Canal Treatment</h3>
+            <p class="treatment-desc">Ideal for infected or damaged tooth</p>
+            <div class="treatment-types">
+              <strong>Types of RCT</strong>
+              <ul>
+                <li>Root Canal Treatment</li>
+                <li>Split RCT</li>
+                <li>Split RCT with rubber dam</li>
+                <li>Split RCT with laser</li>
+              </ul>
+            </div>
+            <div class="treatment-price">
+              <span class="price-label">Starting Price</span>
+              <span class="price-value">₹ 19,999</span>
+            </div>
+            <a href="#book" class="btn btn-primary btn-sm">Get Free Consultation</a>
+          </div>
+        </div>
+
+        <div class="treatment-card">
+          <div class="treatment-img">
+            <div class="tooth-img tooth-img--rerct">
+              <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="60" cy="35" rx="38" ry="30" fill="#FFF3EE" stroke="#FF6B35" stroke-width="2"/>
+                <path d="M30 55 Q25 90 20 120 Q25 125 30 120 Q35 90 40 70" fill="#FFF3EE" stroke="#FF6B35" stroke-width="1.5"/>
+                <path d="M90 55 Q95 90 100 120 Q95 125 90 120 Q85 90 80 70" fill="#FFF3EE" stroke="#FF6B35" stroke-width="1.5"/>
+                <path d="M45 60 Q50 100 48 130 Q53 133 58 130 Q56 100 60 60" fill="#FFF3EE" stroke="#FF6B35" stroke-width="1.5"/>
+                <path d="M75 60 Q70 100 72 130 Q67 133 62 130 Q64 100 60 60" fill="#FFF3EE" stroke="#FF6B35" stroke-width="1.5"/>
+                <path d="M40 40 Q60 25 80 40 Q70 55 50 55 Z" fill="#FF6B35" opacity="0.2"/>
+                <circle cx="60" cy="38" r="8" fill="none" stroke="#FF6B35" stroke-width="2"/>
+                <path d="M52 38 Q56 30 64 35" stroke="#FF6B35" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="treatment-info">
+            <h3>Re-Root Canal Treatment</h3>
+            <p class="treatment-desc">Ideal issues that persist or recur after an initial root canal treatment.</p>
+            <div class="treatment-types">
+              <strong>Types of RCT</strong>
+              <ul>
+                <li>Re-RCT with rubber dam</li>
+                <li>Re-RCT laser specialist</li>
+                <li>e-RCT with retrieval of old RCT filling</li>
+              </ul>
+            </div>
+            <div class="treatment-price">
+              <span class="price-label">Starting Price</span>
+              <span class="price-value">₹ 19,999</span>
+            </div>
+            <a href="#book" class="btn btn-primary btn-sm">Get Free Consultation</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="why-clove" id="why-clove">
+    <div class="container why-inner">
+      <div class="why-left">
+        <div class="section-header section-header--left">
+          <h2>Why Choose Clove Dental?</h2>
+          <p>Clove Dental is India's Leading dental care brand with 600+ clinic nationwide</p>
+        </div>
+        <div class="accordion" id="accordion">
+          <div class="accordion-item open">
+            <button class="accordion-btn" aria-expanded="true">
+              <span>DORI - A.I. enabled Dental chair</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Our AI-powered DORI chair uses advanced sensors and real-time monitoring to ensure a comfortable, precise, and safer dental experience for every patient.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false">
+              <span>10x Safety and 4 steps sterilization process</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Our 4-step sterilization protocol exceeds standard norms — ensuring every instrument used on you is 10x safer than regular clinics.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false">
+              <span>Experienced and Certified Implantologist</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>All our implantologists are certified, experienced, and backed by 30 lakh+ successful implant cases across India.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false">
+              <span>Updated with world class equipments</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>We invest in the latest dental technology — from digital X-rays to CAD/CAM crown systems — for faster, more accurate treatment.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false">
+              <span>Regular audits for safety protocols</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Periodic safety audits across all 600+ clinics ensure every location maintains the highest standards of hygiene and patient safety.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-right">
+        <div class="why-img-wrap">
+          <div class="why-img-placeholder">
+            <div class="why-img-content">
+              <div class="why-doc-icon">👨‍⚕️👩‍⚕️</div>
+              <p>Expert Dental Team</p>
+              <span>600+ Clinics Across India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="testimonials" id="patients">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Our Patients Say</h2>
+        <p>Real smiles, real stories. Here's what our patients love about their CLOVE Dental experience!</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="patient-img-wrap">
+            <div class="patient-img patient-img--1">
+              <span>😊</span>
+            </div>
+            <div class="patient-info">
+              <strong>Shubham</strong>
+              <a href="#" class="treatment-tag orange">Aligners</a>
+              <span class="city">Indore</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="patient-img-wrap">
+            <div class="patient-img patient-img--2">
+              <span>🧔</span>
+            </div>
+            <div class="patient-info">
+              <strong>Shupreet</strong>
+              <a href="#" class="treatment-tag orange">RCT</a>
+              <span class="city">Indore</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="patient-img-wrap">
+            <div class="patient-img patient-img--3">
+              <span>👩</span>
+            </div>
+            <div class="patient-info">
+              <strong>Anita</strong>
+              <a href="#" class="treatment-tag orange">Laser Treatment</a>
+              <span class="city">Bangalore</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="patient-img-wrap">
+            <div class="patient-img patient-img--4">
+              <span>👩‍🦱</span>
+            </div>
+            <div class="patient-info">
+              <strong>Aarti</strong>
+              <a href="#" class="treatment-tag orange">Dentures</a>
+              <span class="city">Indore</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="patient-img-wrap">
+            <div class="patient-img patient-img--5">
+              <span>👨</span>
+            </div>
+            <div class="patient-info">
+              <strong>Aditya</strong>
+              <a href="#" class="treatment-tag orange">Implant</a>
+              <span class="city">Indore</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="patient-img-wrap">
+            <div class="patient-img patient-img--6">
+              <span>👩‍🦳</span>
+            </div>
+            <div class="patient-info">
+              <strong>Nikita</strong>
+              <a href="#" class="treatment-tag orange">Aligners</a>
+              <span class="city">Indore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="google-reviews">
+        <div class="gr-rating">
+          <svg width="36" height="36" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/><path fill="none" d="M0 0h48v48H0z"/></svg>
+          <div>
+            <div class="gr-score">⭐ 4.9</div>
+            <div class="gr-count">(1.6 Lakh +)</div>
+            <div class="gr-label">Verified Google Ratings</div>
+          </div>
+        </div>
+        <div class="gr-reviews">
+          <div class="gr-review-card">
+            <div class="gr-reviewer">
+              <div class="gr-avatar">NS</div>
+              <div>
+                <strong>Neha Singh</strong>
+                <div class="gr-stars">⭐⭐⭐⭐⭐</div>
+              </div>
+              <svg class="gr-google-icon" width="20" height="20" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </div>
+          <div class="gr-review-card">
+            <div class="gr-reviewer">
+              <div class="gr-avatar">NS</div>
+              <div>
+                <strong>Neha Singh</strong>
+                <div class="gr-stars">⭐⭐⭐⭐⭐</div>
+              </div>
+              <svg class="gr-google-icon" width="20" height="20" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </div>
+          <div class="gr-review-card">
+            <div class="gr-reviewer">
+              <div class="gr-avatar">NS</div>
+              <div>
+                <strong>Neha Singh</strong>
+                <div class="gr-stars">⭐⭐⭐⭐</div>
+              </div>
+              <svg class="gr-google-icon" width="20" height="20" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-col">
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>Can I choose the dentist on my own for treatment ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, you can request a specific dentist. We'll do our best to accommodate your preference based on availability at your nearest clinic.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>Will I get the same doctor each time I visit the same clinic ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>We strive to assign you the same dentist for continuity of care. Subject to availability, your records are always accessible to any of our dentists.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>How you are able to provide less prices than other dental brands ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Our scale of 600+ clinics lets us negotiate better rates on materials and equipment, savings we pass directly to our patients.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>How you are able to provide less prices than other dental brands ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>We run regular promotional offers and membership plans, like our ₹399 plan, that make dental care affordable for every Indian family.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-col">
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>What are your dental clinic timings?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Most Clove Dental clinics are open Monday–Saturday, 10 AM to 8 PM. Sunday timings vary by location. Check your nearest clinic for exact hours.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>How can I book an appointment?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>You can book an appointment online via this page, call us at 985-6589-510, or visit your nearest Clove Dental clinic directly.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>How frequently should I visit a dentist?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>We recommend a dental check-up and cleaning every 6 months for most patients. Your dentist may suggest more frequent visits based on your specific needs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-text">clove<span class="logo-smile">:)</span></span>
+        <span class="logo-sub logo-sub--dark">DENTAL</span>
+      </div>
+      <nav class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of service</a>
+        <a href="#">Accessibility</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>All Rights Reserved · 2024, Clove Dental (a brand name of M/s. 5Star Dental Centre Private Limited). Managed By Unbundl</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
